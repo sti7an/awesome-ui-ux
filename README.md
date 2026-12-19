@@ -174,6 +174,7 @@ The day-to-day tools of the trade for designing interfaces. Listed by category a
 - [GIMP](https://www.gimp.org/) — The GNU Image Manipulation Program, free and open-source raster editor.
 - [Krita](https://krita.org/) — Open-source digital painting software, great for illustration and concept art.
 - [Polotno Studio](https://studio.polotno.com/) — A free, browser-based Canva-like design editor.
+- [Kite (kite.new)](https://kite.new/) - Agent-first design tool where people and AI agents edit the same file, with a hosted MCP server.
 
 ## ✏️ Wireframing & Prototyping
 
